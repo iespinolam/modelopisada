@@ -1,5 +1,1 @@
-mediapipe==0.10.33
-opencv-python==4.11.0.86
-numpy==1.26.4
-pandas==2.2.3
-plotly==6.5.2
+# No third-party dependencies are required for the layout shell.
